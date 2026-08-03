@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asisten AI UMKM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800 font-sans">
+    
+    <!-- Navbar / Header -->
+    <header class="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+        <div class="flex items-center gap-3">
+            <span class="rounded-xl bg-sky-600 p-2 text-white text-xl shadow">🤖</span>
+            <div>
+                <span class="text-lg font-bold tracking-tight text-slate-900">Asisten AI UMKM</span>
+                <p class="text-xs text-slate-500">Solusi Cerdas Bisnis Lokal</p>
+            </div>
+        </div>
+        <div>
+            <a href="/login" class="rounded-xl bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white shadow-md hover:bg-slate-800 transition">
+                login
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="mx-auto max-w-6xl px-6 py-12">
+        <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+            <div>
+                <span class="inline-block rounded-full bg-sky-50 border border-sky-200 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-sky-600 mb-4">
+                    Inovasi Digital UMKM
+                </span>
+                <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl leading-tight">
+                    Kembangkan Bisnis Lebih Mudah dengan <span class="text-sky-600">Asisten AI</span>
+                </h1>
+                <p class="mt-4 text-base leading-relaxed text-slate-600">
+                    Teman terbaik pemilik usaha dalam mengurus katalog produk dan memantau sistem bisnis, membuat pengelolaan usaha jadi jauh lebih mudah dan modern
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <a href="/login" class="rounded-xl bg-sky-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-600/20 hover:bg-sky-700 transition">
+                        Masuk ke Dashboard
+                    </a>
+                    <a href="#informasi" class="rounded-xl border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 hover:border-slate-400 transition">
+                        Informasi Selengkapnya
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card Informasi Samping -->
+            <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-xl shadow-slate-200/50">
+                <div class="rounded-2xl bg-gradient-to-br from-sky-600 to-indigo-700 p-6 text-white shadow-md">
+                    <p class="text-xs uppercase tracking-widest font-semibold opacity-80">Fitur Utama Sistem</p>
+                    <h2 class="mt-2 text-2xl font-bold">Terintegrasi & Aman</h2>
+                    <p class="mt-2 text-sm opacity-90 leading-relaxed">
+                        Dilengkapi dengan manajemen produk dinamis, endpoint API aktif, serta keamanan berbasis peran (RBAC) untuk Admin dan Pengguna.
+                    </p>
+                </div>
+                <div class="mt-6 grid grid-cols-2 gap-4 text-center">
+                    <div class="rounded-2xl border border-slate-100 bg-slate-50 p-4">
+                        <p class="text-2xl font-bold text-slate-900">API Aktif</p>
+                        <p class="text-xs text-slate-500 mt-1">/api/produk</p>
+                    </div>
+                    <div class="rounded-2xl border border-slate-100 bg-slate-50 p-4">
+                        <p class="text-2xl font-bold text-slate-900">Secure</p>
+                        <p class="text-xs text-slate-500 mt-1">Role-Based Access</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bagian Informasi Tambahan / Produk -->
+        <section id="informasi" class="mt-20">
+            <div class="mb-6">
+                <p class="text-sm font-semibold uppercase tracking-wider text-sky-600">Studi Kasus</p>
+                <h2 class="text-2xl font-bold text-slate-900">Tentang Asisten AI UMKM</h2>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm text-slate-600 leading-relaxed">
+                <p>
+                    Dibangun dengan Express.js, platform ini siap diandalkan untuk berbagai kebutuhan digital UMKM. Sistem secara otomatis menarik data produk dari penyimpanan lokal, dan Anda dapat langsung menguji endpoint melalui <code class="rounded bg-slate-100 px-2 py-1 text-sm font-mono text-sky-600">/api/status</code> dan <code class="rounded bg-slate-100 px-2 py-1 text-sm font-mono text-sky-600">/api/produk</code>.
+                </p>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
